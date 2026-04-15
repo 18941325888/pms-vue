@@ -1,0 +1,13 @@
+
+  const allowedFileTypes = [
+    "application/vnd.ms-excel", // Microsoft Excel 表格
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", //xlx
+    "application/zip", // Zip files
+    "application/vnd.ms-powerpoint", // PowerPoint files
+    "application/pdf", // PDF files
+    "application/msword", // Word files
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document", //docx
+    "text/csv", // CSV files
+    "image/png", // PNG images
+    "image/jpeg", // JPG images
+  ];
